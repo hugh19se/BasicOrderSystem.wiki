@@ -16,7 +16,7 @@ The "SQL Server Setup" folder in the repo contains a file called "OrderDB.sql". 
 
 you should now be able to query the `Customers` and `Orders` tables, as well as being able to execute the `GetCustomers` and `GetOrders` stored procedures.
 
- ## If you have already created an account on your SQL Server instance with necessary permissions, you can skip to [Adding the SQL Server user to the App Settings](https://github.com/hugh19se/BasicOrderSystem/wiki/_new#adding-the-sql-server-user-to-the-app-settings)
+ ## If you have already created an account on your SQL Server instance with necessary permissions, you can skip to [Adding the SQL Server user to the App Settings](https://github.com/hugh19se/BasicOrderSystem/wiki/SQL-Server-Setup#adding-the-sql-server-user-to-the-app-settings)
 
  ## User creation
 Right click the Logins folder on the server level, and click "New Login"
