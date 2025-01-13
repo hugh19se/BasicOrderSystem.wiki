@@ -96,12 +96,20 @@ This should open a new file, secrets.json. Add the following text to the file:
 }
 ```
 
-Finally, to enable SQL server connectivity, go to `Program.cs` and change `IOrderRetriever`'s concrete implementation from `JSONOrderRetriever` to `SQLServerOrderRetriever`
-
+Finally, to enable SQL Server connectivity, go to either `appsettings.Development.json` or `appsettings.json` depending on target and change `OrderDBDriver` from `JSON` to `SQLServer`\
 Before:
 ```
-builder.Services.AddTransient<IOrderRetriever, JSONOrderRetriever>();
+...
+  "OrderDBDriver": "JSON",
+  "OrderDB": {
+    "ConnectionString": {
+...
 ```
 After:
 ```
-builder.Services.AddTransient<IOrderRetriever, SQLServerOrderRetriever>();
+...
+  "OrderDBDriver": "SQLServer",
+  "OrderDB": {
+    "ConnectionString": {
+...
+```
