@@ -1,4 +1,4 @@
-By default, the `IOrderRetriever` interface uses `JSONOrderRetriever` to simulate db calls as I can't reasonably host a SQL Server instance for this project. If you want to test the SQL Server capability in SQLServerOrderRetriever, you will need to follow the below steps using SQL Server Management Studio
+By default, the `IOrderRetriever` interface uses `JSONOrderRetriever` to simulate db calls as I can't currently host a SQL Server instance for this project. If you want to test the SQL Server capability in `SQLServerOrderRetriever`, you will need to follow the below steps using SQL Server Management Studio
 
  ## Creating the database
 Right click your Databases folder and click "Create Database"
